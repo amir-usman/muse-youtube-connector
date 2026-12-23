@@ -1,0 +1,22 @@
+# Your own channel registry (created by `python3 bin/youtube.py setup`).
+# It holds your channel details, so it must never be committed.
+channels.json
+
+# Secrets: never commit credentials of any kind.
+.env
+.env.*
+*.env
+client_secret*.json
+credentials*.json
+token*.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+
+# Local media and report downloads
+*.mp4
+*.mov
+*.csv

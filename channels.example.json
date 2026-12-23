@@ -1,0 +1,32 @@
+{
+  "channels": {
+    "my-channel": {
+      "credential": "custom.youtube",
+      "expected_title": "My Channel",
+      "expected_id": "UCxxxxxxxxxxxxxxxxxxxxxx",
+      "expected_handle": "@mychannel",
+      "verified": false,
+      "upload_defaults": {
+        "category_id": "24",
+        "category_name": "Entertainment",
+        "language": "en",
+        "ai_disclosure": false,
+        "made_for_kids": false
+      }
+    },
+    "second-channel": {
+      "credential": "custom.youtube-second-channel",
+      "expected_title": "My Second Channel",
+      "expected_id": "",
+      "expected_handle": "@mysecondchannel",
+      "verified": false,
+      "upload_defaults": {
+        "category_id": "27",
+        "category_name": "Education",
+        "language": "en",
+        "ai_disclosure": true,
+        "made_for_kids": false
+      }
+    }
+  }
+}

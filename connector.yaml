@@ -1,0 +1,6 @@
+id: "custom.youtube"
+title: "YouTube (own channels)"
+description: "Manage the user's own YouTube channels through the YouTube Data API v3, YouTube Analytics API and YouTube Reporting API: setup wizard and doctor, channel info, video upload/schedule, thumbnails, video stats, comments, playlists, channel/video analytics reports, and bulk CSV reporting jobs/downloads. Multi-channel: one credential slot per channel."
+include_in_prompt: true
+require_auth: true
+aliases: ["YouTube Data API", "YouTube upload", "YouTube channel", "YouTube analytics"]
